@@ -1,6 +1,486 @@
 {
  "items": [
   {
+   "rcept_no": "20261201800674",
+   "date": "2026-12-01",
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "조회공시요구(풍문또는보도)에대한답변(부인)",
+   "filer": "SK하이닉스",
+   "remark": "유",
+   "category": "위험신호",
+   "level": 3,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800674",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201800608",
+   "date": "2026-12-01",
+   "ticker": "373220",
+   "name": "LG에너지솔루션",
+   "group": "2차전지",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "최대주주등소유주식변동신고서",
+   "filer": "LG에너지솔루션",
+   "remark": "유",
+   "category": "기타",
+   "level": 0,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800608",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201800598",
+   "date": "2026-12-01",
+   "ticker": "005380",
+   "name": "현대차",
+   "group": "자동차",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "영업(잠정)실적(공정공시)",
+   "filer": "현대자동차",
+   "remark": "유",
+   "category": "실적",
+   "level": 3,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201800490",
+   "date": "2026-12-01",
+   "ticker": "035420",
+   "name": "NAVER",
+   "group": "플랫폼",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "기업설명회(IR)개최(안내공시)",
+   "filer": "NAVER",
+   "remark": "유",
+   "category": "기타",
+   "level": 0,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800490",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201800385",
+   "date": "2026-12-01",
+   "ticker": "373220",
+   "name": "LG에너지솔루션",
+   "group": "2차전지",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "[기재정정]유상증자결정(종속회사의주요경영사항)",
+   "filer": "LG에너지솔루션",
+   "remark": "유",
+   "category": "증자·CB",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800385",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201800373",
+   "date": "2026-12-01",
+   "ticker": "373220",
+   "name": "LG에너지솔루션",
+   "group": "2차전지",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "[기재정정]타법인주식및출자증권취득결정",
+   "filer": "LG에너지솔루션",
+   "remark": "유",
+   "category": "지배구조",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800373",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201800250",
+   "date": "2026-12-01",
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "조회공시요구(풍문또는보도)",
+   "filer": "유가증권시장본부",
+   "remark": "유",
+   "category": "위험신호",
+   "level": 3,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800250",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000371",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "최정현",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000371",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000315",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "박현아",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000315",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000270",
+   "date": "2026-12-01",
+   "ticker": "373220",
+   "name": "LG에너지솔루션",
+   "group": "2차전지",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "LG화학",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000270",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000261",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "송형철",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000261",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000255",
+   "date": "2026-12-01",
+   "ticker": "373220",
+   "name": "LG에너지솔루션",
+   "group": "2차전지",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "filer": "LG화학",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000255",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000190",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "한재필",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000190",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000168",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이상원",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000168",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000148",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "한희구",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000148",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000136",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이기조",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000136",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000123",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이상희",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000123",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000101",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "황이태",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000101",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000099",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "허노익",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000099",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000098",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이길성",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000098",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000088",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "최주원",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000088",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000072",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이동우",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000072",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000050",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "오하나",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000050",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000046",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "한상욱",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000046",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000015",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "박대우",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000015",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000014",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "구동한",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000014",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000010",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "최선영",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000010",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000007",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "SONG JOOYOUNG",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000007",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000004",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "형승용",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000004",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261201000003",
+   "date": "2026-12-01",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "길민선",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000003",
+   "is_new": true
+  },
+  {
    "rcept_no": "20261130800810",
    "date": "2026-11-30",
    "ticker": "005380",
@@ -14,7 +494,7 @@
    "category": "기타",
    "level": 0,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800810",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130800361",
@@ -46,7 +526,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001730",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001662",
@@ -62,7 +542,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001662",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001648",
@@ -78,7 +558,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001648",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001644",
@@ -94,7 +574,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001644",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001637",
@@ -110,7 +590,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001637",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001554",
@@ -126,7 +606,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001554",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001537",
@@ -142,7 +622,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001537",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001504",
@@ -158,7 +638,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001504",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001458",
@@ -174,7 +654,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001458",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001437",
@@ -190,7 +670,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001437",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001419",
@@ -206,7 +686,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001419",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001409",
@@ -222,7 +702,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001409",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001400",
@@ -238,7 +718,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001400",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130001390",
@@ -254,7 +734,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001390",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130000988",
@@ -270,7 +750,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000988",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130000893",
@@ -286,7 +766,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000893",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261130000783",
