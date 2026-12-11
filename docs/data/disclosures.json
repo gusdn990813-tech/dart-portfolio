@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "rcept_no": "20261211000544",
+   "date": "2026-12-11",
+   "ticker": "005380",
+   "name": "현대차",
+   "group": "자동차",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "특수관계인으로부터기타유가증권매수",
+   "filer": "현대자동차",
+   "remark": "공",
+   "category": "기타",
+   "level": 0,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000544",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261211000388",
+   "date": "2026-12-11",
+   "ticker": "035420",
+   "name": "NAVER",
+   "group": "플랫폼",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "특수관계인과의내부거래",
+   "filer": "NAVER",
+   "remark": "공",
+   "category": "기타",
+   "level": 0,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000388",
+   "is_new": true
+  },
+  {
    "rcept_no": "20261210000762",
    "date": "2026-12-10",
    "ticker": "000660",
