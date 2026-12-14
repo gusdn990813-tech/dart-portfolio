@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "rcept_no": "20261214800005",
+   "date": "2026-12-14",
+   "ticker": "068270",
+   "name": "셀트리온",
+   "group": "바이오",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "투자판단관련주요경영사항              (CTP6 SC(허쥬마 피하주사 제형) 유럽의약품청(EMA) 산하 약물사용자문위원회(CHMP) 판매 승인 권고 획득)",
+   "filer": "셀트리온",
+   "remark": "유",
+   "category": "기타",
+   "level": 0,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800005",
+   "is_new": true
+  },
+  {
    "rcept_no": "20261211000544",
    "date": "2026-12-11",
    "ticker": "005380",
