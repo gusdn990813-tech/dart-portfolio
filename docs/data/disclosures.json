@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "rcept_no": "20261218000320",
+   "date": "2026-12-18",
+   "ticker": "068270",
+   "name": "셀트리온",
+   "group": "바이오",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "윤사룡",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000320",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261218000316",
+   "date": "2026-12-18",
+   "ticker": "068270",
+   "name": "셀트리온",
+   "group": "바이오",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "마민지",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000316",
+   "is_new": true
+  },
+  {
    "rcept_no": "20261217800724",
    "date": "2026-12-17",
    "ticker": "000660",
