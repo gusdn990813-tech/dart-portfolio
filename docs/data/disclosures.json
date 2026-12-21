@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "rcept_no": "20261221000336",
+   "date": "2026-12-21",
+   "ticker": "000660",
+   "name": "SK하이닉스",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "자기주식취득결과보고서",
+   "filer": "SK하이닉스",
+   "remark": "",
+   "category": "자기주식",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336",
+   "is_new": true
+  },
+  {
    "rcept_no": "20261218000460",
    "date": "2026-12-18",
    "ticker": "005930",
