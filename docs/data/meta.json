@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-20T22:56:10.064087+09:00",
- "updated_at_display": "2026-12-20 22:56 KST",
+ "updated_at": "2026-12-21T10:42:04.805115+09:00",
+ "updated_at_display": "2026-12-21 10:42 KST",
  "range": {
-  "from": "20260921",
-  "to": "20261220",
+  "from": "20260922",
+  "to": "20261221",
   "lookback_days": 90,
   "keep_days": 365
  },
