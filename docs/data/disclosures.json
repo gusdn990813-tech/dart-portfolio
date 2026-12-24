@@ -30,7 +30,7 @@
    "category": "기타",
    "level": 0,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000399",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261224000239",
@@ -46,7 +46,7 @@
    "category": "기타",
    "level": 0,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000239",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261224000228",
@@ -62,7 +62,7 @@
    "category": "기타",
    "level": 0,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000228",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261224000217",
@@ -78,7 +78,7 @@
    "category": "기타",
    "level": 0,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000217",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261224000206",
@@ -94,7 +94,7 @@
    "category": "기타",
    "level": 0,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000206",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261224000202",
@@ -110,7 +110,7 @@
    "category": "기타",
    "level": 0,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000202",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261222000515",
