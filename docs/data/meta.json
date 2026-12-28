@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-28T19:36:31.141897+09:00",
- "updated_at_display": "2026-12-28 19:36 KST",
+ "updated_at": "2026-12-29T06:15:52.068003+09:00",
+ "updated_at_display": "2026-12-29 06:15 KST",
  "range": {
-  "from": "20260929",
-  "to": "20261228",
+  "from": "20260930",
+  "to": "20261229",
   "lookback_days": 90,
   "keep_days": 365
  },
  "total": 1552,
- "new_count": 1,
+ "new_count": 0,
  "unresolved_tickers": [],
  "holdings": [
   {
