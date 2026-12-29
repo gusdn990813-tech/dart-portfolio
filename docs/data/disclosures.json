@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "rcept_no": "20261229000487",
+   "date": "2026-12-29",
+   "ticker": "035420",
+   "name": "NAVER",
+   "group": "플랫폼",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "하재영",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000487",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261229000479",
+   "date": "2026-12-29",
+   "ticker": "035420",
+   "name": "NAVER",
+   "group": "플랫폼",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이정안",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000479",
+   "is_new": true
+  },
+  {
    "rcept_no": "20261229000121",
    "date": "2026-12-29",
    "ticker": "005930",
@@ -14,7 +46,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000121",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261228000181",
