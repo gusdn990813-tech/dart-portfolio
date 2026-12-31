@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "rcept_no": "20261231000632",
+   "date": "2026-12-31",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "김수목",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000632",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261231000628",
+   "date": "2026-12-31",
+   "ticker": "005930",
+   "name": "삼성전자",
+   "group": "반도체",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "최원준",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000628",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261231000422",
+   "date": "2026-12-31",
+   "ticker": "068270",
+   "name": "셀트리온",
+   "group": "바이오",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "이상준",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000422",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261231000421",
+   "date": "2026-12-31",
+   "ticker": "068270",
+   "name": "셀트리온",
+   "group": "바이오",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "양현주",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000421",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261231000420",
+   "date": "2026-12-31",
+   "ticker": "068270",
+   "name": "셀트리온",
+   "group": "바이오",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "송수은",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000420",
+   "is_new": true
+  },
+  {
+   "rcept_no": "20261231000419",
+   "date": "2026-12-31",
+   "ticker": "068270",
+   "name": "셀트리온",
+   "group": "바이오",
+   "kind": "보유",
+   "market": "코스피",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "filer": "백경민",
+   "remark": "",
+   "category": "지분변동",
+   "level": 2,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000419",
+   "is_new": true
+  },
+  {
    "rcept_no": "20261231000024",
    "date": "2026-12-31",
    "ticker": "005930",
@@ -14,7 +110,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261230801171",
@@ -30,7 +126,7 @@
    "category": "계약·투자",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261230800280",
@@ -46,7 +142,7 @@
    "category": "지배구조",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800280",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261230001042",
@@ -62,7 +158,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001042",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261230001039",
@@ -78,7 +174,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001039",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261230001029",
@@ -94,7 +190,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001029",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261230000787",
@@ -110,7 +206,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000787",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261229000487",
