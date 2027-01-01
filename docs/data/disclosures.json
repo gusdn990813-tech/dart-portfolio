@@ -14,7 +14,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000632",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261231000628",
@@ -30,7 +30,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000628",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261231000422",
@@ -46,7 +46,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000422",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261231000421",
@@ -62,7 +62,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000421",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261231000420",
@@ -78,7 +78,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000420",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261231000419",
@@ -94,7 +94,7 @@
    "category": "지분변동",
    "level": 2,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000419",
-   "is_new": true
+   "is_new": false
   },
   {
    "rcept_no": "20261231000024",
