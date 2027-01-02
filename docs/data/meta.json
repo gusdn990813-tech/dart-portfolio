@@ -1,9 +1,9 @@
 {
- "updated_at": "2027-01-01T20:58:32.663758+09:00",
- "updated_at_display": "2027-01-01 20:58 KST",
+ "updated_at": "2027-01-02T11:59:03.477756+09:00",
+ "updated_at_display": "2027-01-02 11:59 KST",
  "range": {
-  "from": "20261003",
-  "to": "20270101",
+  "from": "20261004",
+  "to": "20270102",
   "lookback_days": 90,
   "keep_days": 365
  },
